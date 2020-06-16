@@ -1,0 +1,1 @@
+[technology stack](https://docs.google.com/spreadsheets/d/1XSfokwGJ49zuc-F88OZOEf6msiwDZoUET2hqEnMGyYE/edit?usp=sharing)
