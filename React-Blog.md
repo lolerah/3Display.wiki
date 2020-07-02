@@ -1,1 +1,0 @@
-[React Blog](https://www.nafrontendzie.pl/kategoria/programowanie)
